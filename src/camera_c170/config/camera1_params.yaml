@@ -1,0 +1,11 @@
+/**:
+  ros__parameters:
+    video_device: "/dev/video2"
+    framerate: 30.0
+    image_width: 640
+    image_height: 480
+    pixel_format: "yuyv"s
+    camera_name: "camera_top"
+    camera_frame_id: "camera_top_optical_frame"
+    io_method: "mmap"
+    camera_info_url: "package://camera_c170/config/camera1_calibration.yaml"

@@ -1,0 +1,11 @@
+/**:
+  ros__parameters:
+    video_device: "/dev/video0"
+    framerate: 30.0
+    image_width: 640
+    image_height: 480
+    pixel_format: "yuyv"
+    camera_name: "camera_wrist"
+    camera_frame_id: "camera_wrist_optical_frame"
+    io_method: "mmap"
+    camera_info_url: "package://camera_c170/config/camera0_calibration.yaml"
